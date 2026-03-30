@@ -1,0 +1,33 @@
+{
+  "name": "llm-adapter-demo",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A minimal LLM adapter demo inspired by Roo-Code's adapter layer, supporting Claude and GPT",
+  "author": "ditingdapeng",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ditingdapeng/build-your-coding-agent",
+    "directory": "01-llm-adapter"
+  },
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "tsx src/index.ts",
+    "dev": "tsx watch src/index.ts"
+  },
+  "keywords": ["llm", "adapter", "claude", "openai", "gpt", "typescript"],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "openai": "^4.77.0",
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "tsx": "^4.19.0",
+    "@types/node": "^22.10.0"
+  }
+}
